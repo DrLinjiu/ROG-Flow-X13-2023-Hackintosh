@@ -11,7 +11,7 @@
 > - **这份 EFI 只在作者本人的机器上测试过。** 下面列出的其他机型变体、硬件表之外的 BIOS 版本，以及其他地区的配置，都属于未经验证的推测。
 > - **作者不负任何责任。** 因使用、误用或转发本 EFI 造成的任何数据丢失、数据损坏、硬件损坏、保修失效或其他后果，作者一概不承担责任。使用风险由你自行承担。
 
-适用于 **ASUS ROG 幻13 GV302**（Ryzen 9 7940HS / Radeon 780M / RTX 4050/4060 Laptop）的 OpenCore EFI。
+适用于 **ASUS ROG 幻13 GV302**（Ryzen 9 7940HS / Radeon 780M / RTX 4050/4060/4070 Laptop）的 OpenCore EFI。
 实测系统：**macOS Sequoia/Tahoe**。
 
 > ⚠️ **启动前必须先自己生成三码。** 仓库里 `OC/config.plist` 的四个身份字段都是明显的占位符
@@ -28,7 +28,7 @@
 | CPU | AMD Ryzen 9 7940HS（8C/16T，Zen 4） |
 | 核显 | AMD Radeon 780M |
 | 独显 | NVIDIA GeForce RTX 4050/4060/4070 Laptop |
-| 内屏 | 2560×1600 165Hz |
+| 内屏 | 2560×1600 165Hz / 1920x1200 120Hz |
 | 内存 | 16/32GB LPDDR5 6400MHz |
 | 硬盘 | WD SN740 NVMe |
 | 无线 | MediaTek MT7922 |
