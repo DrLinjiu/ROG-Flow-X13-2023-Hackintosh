@@ -1,0 +1,39 @@
+# macOS
+.DS_Store
+._*
+.Spotlight-V100/
+.Trashes/
+.fseventsd/
+
+# Windows
+Thumbs.db
+desktop.ini
+__MACOSX/
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*~
+
+# Leftover backups and patch rejects
+*.bak
+*.orig
+*.rej
+*.tmp
+
+# OpenCore debug output (large, machine-specific, no value to others)
+opencore-*.txt
+boot-log*
+SysReport/
+*.panic
+
+# Release archives (shipped through Releases, not committed)
+*.zip
+*.dmg
+*.tar.gz
+*.iso
+
+# Local scratch
+private/
+*.code-workspace
