@@ -2,6 +2,22 @@
 
 English | [简体中文](README_CN.md)
 
+> ## ⚠️ Warning
+>
+> **This is not a plug-and-play EFI, and it comes with no warranty.**
+>
+> - You are expected to be comfortable with **OpenCore Auxiliary Tools (OCAT)** and **ProperTree**,
+>   to understand how Hackintosh and OpenCore actually work, and to know how to edit
+>   `config.plist` yourself. If you only want to copy files and hope, this EFI is not for you.
+> - **Back up every important file before you start.** A bad OpenCore configuration can leave a
+>   disk unbootable, and a wrong ACPI patch or device property can hang the firmware.
+> - **This EFI has only ever been tested on the author's own laptop.** The model variants listed
+>   below, any BIOS revision other than the one in the hardware table, and any other region's
+>   configuration are untested guesses.
+> - **No liability.** The author accepts no responsibility for data loss, data corruption,
+>   hardware damage, voided warranties, or any other consequence of using, misusing or
+>   redistributing this EFI. You use it entirely at your own risk.
+
 OpenCore EFI for **ASUS ROG Flow X13 GV302** (Ryzen 9 7940HS / Radeon 780M / RTX 4050/4060/4070 Laptop).
 Tested with **macOS Sequoia/Tahoe**.
 
