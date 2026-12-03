@@ -85,13 +85,13 @@ NVIDIA driver = [NullMoth](https://github.com/nullmoth/nvidia-macos-driver).
 - Sleep / wake over many cycles
 - Battery life / power management tuning
 - XG Mobile external GPU dock + USB4 external GPU dock
+- AirDrop and Handoff — replace new version of AirportMtkWlan
 - Touchscreen and stylus (not measured here)
 
 **Known problems**
 
 - **USB4** — not working
 - **External display via dGPU** — not working
-- **AirDrop and Handoff** — not working
 - **Fn brightness keys in dGPU-direct mode** — see below [Fn Brightness Keys](#fn-brightness-keys)
 
 ---
